@@ -4,4 +4,5 @@
 :HL["/my-portfolio/_next/static/media/cd21efaca8026c00-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/my-portfolio/_next/static/css/aac47031e90b9f10.css","style"]
 :HL["/my-portfolio/screens/lpq-icon.png","image"]
-0:{"buildId":"p_pqmmnr5W3Sw4a91_tTl","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/my-portfolio/screens/ss-icon.png","image"]
+0:{"buildId":"nZwZb73m_m_qZOCAY2Omd","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
